@@ -1,0 +1,98 @@
+{
+  "ai": {
+    "enabled": false,
+    "base_url": "",
+    "model": "",
+    "api_key_env": "AI_API_KEY",
+    "timeout_seconds": 120
+  },
+  "calendar": {
+    "data_dir": "data"
+  },
+  "chat": {
+    "enabled": false,
+    "qq": {
+      "enabled": false,
+      "provider": "napcat",
+      "http_url": "http://127.0.0.1:3000",
+      "token_env": "NAPCAT_TOKEN",
+      "groups": [],
+      "poll_count": 100,
+      "timeout_seconds": 15
+    },
+    "wechat": {
+      "enabled": false,
+      "cli_path": "wechat-cli-plus/entry.py",
+      "groups": [],
+      "history_limit": 100,
+      "timeout_seconds": 45
+    },
+    "collection": {
+      "enabled": true,
+      "qq_interval_seconds": 120,
+      "wechat_interval_seconds": 300,
+      "page_size": 100,
+      "max_pages_per_tick": 10,
+      "overlap_minutes": 10
+    },
+    "limits": {
+      "min_messages_per_group": 1,
+      "max_messages_per_group": 500,
+      "max_chars_per_group": 50000
+    },
+    "filter": {
+      "preferences": ""
+    },
+    "four_batch": {
+      "enabled": true,
+      "slots": [
+        "08:00",
+        "11:00",
+        "17:00",
+        "before_report"
+      ],
+      "start_grace_seconds": 120,
+      "retry_window_seconds": 900
+    },
+    "retention_days": 30
+  },
+  "email": {
+    "enabled": false,
+    "mailboxes": [],
+    "filter": {
+      "important_senders": [],
+      "normal_senders": [],
+      "blocked_senders": [],
+      "preferences": ""
+    },
+    "retention_days": 30
+  },
+  "notify": {
+    "serverchan": {
+      "enabled": false,
+      "sendkey_env": "SERVERCHAN_SENDKEY",
+      "mode": "full",
+      "max_body_chars": 20000,
+      "timeout_seconds": 10,
+      "max_daily_attempts": 5
+    }
+  },
+  "network": {
+    "direct_hosts": [
+      "localhost",
+      "127.0.0.1",
+      "::1"
+    ]
+  },
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "utc_offset_hours": 8,
+    "slots": [
+      "21:30"
+    ],
+    "daily_at": "21:15",
+    "collect_delay_minutes": 5,
+    "catch_up_on_resume": true,
+    "catch_up_after": "08:00"
+  }
+}

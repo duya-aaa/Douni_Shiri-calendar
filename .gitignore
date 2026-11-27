@@ -1,0 +1,51 @@
+# 本机配置和凭据
+config.json
+config.*.json
+!config.example.json
+.secrets*
+!.secrets.example.json
+.env*
+.wrangler/
+.wechat-cli/
+*.pem
+*.key
+*.pfx
+# 数据与生成产物
+data/
+*.sqlite*
+*.db*
+*.ics
+*.wakeup_schedule
+digest-*.md
+logs/
+*.log
+backups/
+project-backups/
+.planning/
+*.zip
+*.lock
+# 依赖、运行时和构建
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+node_modules/
+SnowLuma/
+NapCat.Framework/
+*.exe
+*.dll
+*.arm64
+*.x86_64
+wechat-cli-plus/**/*.json
+!wechat-cli-plus/npm/**/package.json
+# 本地测试和诊断
+test_*
+*_test.py
+tests/
+validation/
+diagnostics/
+verify-*.py

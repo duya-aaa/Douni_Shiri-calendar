@@ -1,0 +1,8 @@
+# Python 3.12+. Calendar, chat and email use the standard library (Windows Python with Tcl/Tk).
+# IANA time zone data on Windows.
+tzdata>=2024.1
+# Optional vendored WeChat CLI dependencies (from its pyproject.toml).
+click>=8.1,<9
+pycryptodome>=3.19,<4
+zstandard>=0.22,<1
+# Development tests use unittest and require no extra packages.
